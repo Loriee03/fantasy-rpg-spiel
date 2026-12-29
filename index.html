@@ -13,8 +13,8 @@
     <link rel="icon" href="./icon-180.png" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Fantasy RPG</title>
-    <script type="module" crossorigin src="./assets/index-JbLSk6Zi.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-kOAhHPso.css">
+    <script type="module" crossorigin src="./assets/index-kJvSGzQx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CZH5g0-j.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -22,6 +22,7 @@
     <div id="fade"></div>
     <div id="hud">
       <div id="health"><div id="health-fill"></div><span id="health-text"></span></div>
+      <div id="mana"><div id="mana-fill"></div><span id="mana-text"></span></div>
       <div id="experience"><div id="experience-fill"></div></div>
       <div id="progress">
         <span id="level"></span>
@@ -34,16 +35,17 @@
       <ul id="buffs"></ul>
       <ul id="quests"></ul>
     </div>
-    <div id="messages" role="status"></div>
     <div id="boss" hidden>
       <strong id="boss-name"></strong>
       <div id="boss-health"><div id="boss-fill"></div></div>
     </div>
+    <div id="messages" role="status"></div>
     <button id="interact" type="button" hidden></button>
     <button id="bag" class="round" type="button" aria-label="Inventar">🎒</button>
     <button id="potion" class="round" type="button" aria-label="Heiltrank trinken">
       🧪<small id="potion-count"></small>
     </button>
+    <div id="abilities"></div>
     <button id="attack" type="button" aria-label="Angreifen">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M20 2 L22 4 L11 15 L9 13 Z" fill="#fff" />
@@ -58,7 +60,7 @@
     <div id="inventory" role="dialog" aria-label="Inventar" hidden>
       <div id="inventory-panel">
         <section>
-          <h2>Abenteurer</h2>
+          <h2 id="inventory-title"></h2>
           <div id="inventory-equipment"></div>
           <ul id="inventory-stats"></ul>
         </section>
@@ -70,6 +72,25 @@
           <button id="inventory-close" type="button" aria-label="Schließen">✕</button>
           <div id="inventory-details"></div>
         </section>
+      </div>
+    </div>
+    <div id="editor" role="dialog" aria-label="Charaktereditor" hidden>
+      <div id="editor-panel">
+        <label id="editor-name-row">
+          <span>Name</span>
+          <input id="editor-name" type="text" maxlength="14" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" />
+        </label>
+        <div id="editor-scroll">
+          <h2>Klasse</h2>
+          <div id="editor-classes" role="group" aria-label="Klasse"></div>
+          <div id="editor-class-info"></div>
+          <h2>Aussehen</h2>
+          <div id="editor-looks"></div>
+        </div>
+        <footer>
+          <button id="editor-cancel" class="action quiet" type="button">Abbrechen</button>
+          <button id="editor-done" class="action" type="button"></button>
+        </footer>
       </div>
     </div>
     <div id="dialogue" role="dialog" aria-label="Gespräch" hidden>
