@@ -13,8 +13,8 @@
     <link rel="icon" href="./icon-180.png" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Fantasy RPG</title>
-    <script type="module" crossorigin src="./assets/index-CgZR3Nim.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bd8tlPiu.css">
+    <script type="module" crossorigin src="./assets/index-BKwCxfVq.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BgY0DRe0.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -31,6 +31,7 @@
         <span id="version"></span>
         <span id="fps"></span>
       </div>
+      <ul id="quests"></ul>
     </div>
     <div id="messages" role="status"></div>
     <div id="boss" hidden>
@@ -68,6 +69,25 @@
           <button id="inventory-close" type="button" aria-label="Schließen">✕</button>
           <div id="inventory-details"></div>
         </section>
+      </div>
+    </div>
+    <div id="dialogue" role="dialog" aria-label="Gespräch" hidden>
+      <div id="dialogue-panel">
+        <h2 id="dialogue-name"></h2>
+        <p id="dialogue-text"></p>
+        <div id="dialogue-buttons"></div>
+      </div>
+    </div>
+    <div id="board" role="dialog" aria-label="Auftragsbrett" hidden>
+      <div id="board-panel">
+        <header>
+          <div>
+            <h2>Abenteurergilde</h2>
+            <p id="board-rank"></p>
+          </div>
+          <button id="board-close" type="button" aria-label="Schließen">✕</button>
+        </header>
+        <div id="board-list"></div>
       </div>
     </div>
     <div id="rotate-hint"><p>Bitte drehe dein iPhone ins Querformat.</p></div>
