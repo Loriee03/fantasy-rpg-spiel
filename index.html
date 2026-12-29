@@ -13,19 +13,29 @@
     <link rel="icon" href="./icon-180.png" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Fantasy RPG</title>
-    <script type="module" crossorigin src="./assets/index-CWvD6BkD.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BYX5j_WH.css">
+    <script type="module" crossorigin src="./assets/index-9T7_1XQu.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DxdKzU1J.css">
   </head>
   <body>
     <canvas id="game"></canvas>
     <div id="combat-overlay"></div>
     <div id="hud">
       <div id="health"><div id="health-fill"></div><span id="health-text"></span></div>
+      <div id="experience"><div id="experience-fill"></div></div>
+      <div id="progress">
+        <span id="level"></span>
+        <span><span aria-hidden="true">🪙</span> <span id="gold"></span></span>
+      </div>
       <div id="info">
         <span id="version"></span>
         <span id="fps"></span>
       </div>
     </div>
+    <div id="messages" role="status"></div>
+    <button id="bag" class="round" type="button" aria-label="Inventar">🎒</button>
+    <button id="potion" class="round" type="button" aria-label="Heiltrank trinken">
+      🧪<small id="potion-count"></small>
+    </button>
     <button id="attack" type="button" aria-label="Angreifen">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M20 2 L22 4 L11 15 L9 13 Z" fill="#fff" />
@@ -37,6 +47,23 @@
       <span>Gleich erwachst du wieder am Startpunkt.</span>
     </div>
     <div id="joystick" hidden><div id="joystick-knob"></div></div>
+    <div id="inventory" role="dialog" aria-label="Inventar" hidden>
+      <div id="inventory-panel">
+        <section>
+          <h2>Abenteurer</h2>
+          <div id="inventory-equipment"></div>
+          <ul id="inventory-stats"></ul>
+        </section>
+        <section>
+          <h2>Tasche</h2>
+          <div id="inventory-slots"></div>
+        </section>
+        <section>
+          <button id="inventory-close" type="button" aria-label="Schließen">✕</button>
+          <div id="inventory-details"></div>
+        </section>
+      </div>
+    </div>
     <div id="rotate-hint"><p>Bitte drehe dein iPhone ins Querformat.</p></div>
     <div id="error" role="alert" hidden>
       <h1>Etwas ist schiefgelaufen</h1>
