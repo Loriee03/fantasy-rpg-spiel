@@ -1,0 +1,11 @@
+{
+  "name": "Fantasy RPG",
+  "short_name": "Fantasy RPG",
+  "lang": "de",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#87c5e8",
+  "theme_color": "#87c5e8",
+  "icons": [{ "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }]
+}

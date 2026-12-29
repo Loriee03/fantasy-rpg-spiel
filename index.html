@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#87c5e8" />
+    <meta name="robots" content="noindex" />
+    <!-- Started from the iPhone Home Screen, the game runs without the address bar. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Fantasy RPG" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon-180.png" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <title>Fantasy RPG</title>
+    <script type="module" crossorigin src="./assets/index-BA5_Gm56.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CCwcAeGi.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <span id="version"></span>
+      <span id="fps"></span>
+    </div>
+    <div id="joystick" hidden><div id="joystick-knob"></div></div>
+    <div id="rotate-hint"><p>Bitte drehe dein iPhone ins Querformat.</p></div>
+    <div id="error" role="alert" hidden>
+      <h1>Etwas ist schiefgelaufen</h1>
+      <p id="error-message"></p>
+      <p>Mach bitte einen Screenshot und lade die Seite danach neu.</p>
+    </div>
+  </body>
+</html>
