@@ -13,8 +13,8 @@
     <link rel="icon" href="./icon-180.png" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Fantasy RPG</title>
-    <script type="module" crossorigin src="./assets/index-DygW4oj5.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CUguhbnh.css">
+    <script type="module" crossorigin src="./assets/index-j_O1lTjl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CUfLqBCm.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -43,6 +43,7 @@
     <div id="messages" role="status"></div>
     <button id="interact" type="button" hidden></button>
     <button id="bag" class="round" type="button" aria-label="Inventar">🎒</button>
+    <button id="gear" class="round" type="button" aria-label="Einstellungen">⚙️</button>
     <button id="potion" class="round" type="button" aria-label="Heiltrank trinken">
       🧪<small id="potion-count"></small>
     </button>
@@ -135,6 +136,15 @@
         </header>
         <div id="service-tabs"></div>
         <div id="service-list" class="menu-list"></div>
+      </div>
+    </div>
+    <div id="settings" class="menu" role="dialog" aria-label="Einstellungen" hidden>
+      <div id="settings-panel" class="menu-panel">
+        <header>
+          <h2>Einstellungen</h2>
+          <button id="settings-close" class="menu-close" type="button" aria-label="Schließen">✕</button>
+        </header>
+        <div id="settings-list"></div>
       </div>
     </div>
     <div id="rotate-hint"><p>Bitte drehe dein iPhone ins Querformat.</p></div>
