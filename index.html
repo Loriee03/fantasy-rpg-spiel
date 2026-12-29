@@ -13,14 +13,28 @@
     <link rel="icon" href="./icon-180.png" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Fantasy RPG</title>
-    <script type="module" crossorigin src="./assets/index-BA5_Gm56.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CCwcAeGi.css">
+    <script type="module" crossorigin src="./assets/index-CWvD6BkD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BYX5j_WH.css">
   </head>
   <body>
     <canvas id="game"></canvas>
+    <div id="combat-overlay"></div>
     <div id="hud">
-      <span id="version"></span>
-      <span id="fps"></span>
+      <div id="health"><div id="health-fill"></div><span id="health-text"></span></div>
+      <div id="info">
+        <span id="version"></span>
+        <span id="fps"></span>
+      </div>
+    </div>
+    <button id="attack" type="button" aria-label="Angreifen">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20 2 L22 4 L11 15 L9 13 Z" fill="#fff" />
+        <path d="M6 12 L12 18 M8.5 15.5 L4 20" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" />
+      </svg>
+    </button>
+    <div id="defeat" hidden>
+      <strong>Du wurdest besiegt</strong>
+      <span>Gleich erwachst du wieder am Startpunkt.</span>
     </div>
     <div id="joystick" hidden><div id="joystick-knob"></div></div>
     <div id="rotate-hint"><p>Bitte drehe dein iPhone ins Querformat.</p></div>
