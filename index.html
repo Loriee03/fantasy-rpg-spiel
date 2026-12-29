@@ -13,8 +13,8 @@
     <link rel="icon" href="./icon-180.png" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Fantasy RPG</title>
-    <script type="module" crossorigin src="./assets/index-kJvSGzQx.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CZH5g0-j.css">
+    <script type="module" crossorigin src="./assets/index-DygW4oj5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CUguhbnh.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -33,6 +33,7 @@
         <span id="fps"></span>
       </div>
       <ul id="buffs"></ul>
+      <ul id="party" aria-label="Gruppe"></ul>
       <ul id="quests"></ul>
     </div>
     <div id="boss" hidden>
@@ -110,6 +111,19 @@
           <button id="board-close" class="menu-close" type="button" aria-label="Schließen">✕</button>
         </header>
         <div id="board-list" class="menu-list"></div>
+      </div>
+    </div>
+    <div id="party-menu" class="menu" role="dialog" aria-label="Gruppe" hidden>
+      <div id="party-panel" class="menu-panel">
+        <header>
+          <div>
+            <h2>Deine Gruppe</h2>
+            <p id="party-info"></p>
+          </div>
+          <span id="party-gold"></span>
+          <button id="party-close" class="menu-close" type="button" aria-label="Schließen">✕</button>
+        </header>
+        <div id="party-list" class="menu-list"></div>
       </div>
     </div>
     <div id="service" class="menu" role="dialog" hidden>
