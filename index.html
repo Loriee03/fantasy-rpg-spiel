@@ -13,12 +13,13 @@
     <link rel="icon" href="./icon-180.png" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <title>Fantasy RPG</title>
-    <script type="module" crossorigin src="./assets/index-9T7_1XQu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DxdKzU1J.css">
+    <script type="module" crossorigin src="./assets/index-CgZR3Nim.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bd8tlPiu.css">
   </head>
   <body>
     <canvas id="game"></canvas>
     <div id="combat-overlay"></div>
+    <div id="fade"></div>
     <div id="hud">
       <div id="health"><div id="health-fill"></div><span id="health-text"></span></div>
       <div id="experience"><div id="experience-fill"></div></div>
@@ -32,6 +33,11 @@
       </div>
     </div>
     <div id="messages" role="status"></div>
+    <div id="boss" hidden>
+      <strong id="boss-name"></strong>
+      <div id="boss-health"><div id="boss-fill"></div></div>
+    </div>
+    <button id="interact" type="button" hidden></button>
     <button id="bag" class="round" type="button" aria-label="Inventar">🎒</button>
     <button id="potion" class="round" type="button" aria-label="Heiltrank trinken">
       🧪<small id="potion-count"></small>

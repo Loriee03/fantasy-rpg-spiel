@@ -1,4 +1,4 @@
-import{_}from"./index-9T7_1XQu.js";import{a,i as ee,n as te,r as ne,t as re}from"./logDepthDeclaration-Bm_JLjTP.js";import{t as ie}from"./helperFunctions-Sy2qr62C.js";var n=`uvAttributeDeclaration`,r=`#if defined(UV{X}) && !defined(USE_VERTEX_PULLING)
+import{_}from"./index-CgZR3Nim.js";import{a,i as ee,n as te,r as ne,t as re}from"./logDepthDeclaration-CJ4KacdK.js";import{t as ie}from"./helperFunctions-zwb2uz8h.js";var n=`uvAttributeDeclaration`,r=`#if defined(UV{X}) && !defined(USE_VERTEX_PULLING)
 attribute uv{X}: vec2f;
 #endif
 `;_.IncludesShadersStoreWGSL[n]||(_.IncludesShadersStoreWGSL[n]=r);var ae={name:n,shader:r},i=`bonesDeclaration`,e=`#if NUM_BONE_INFLUENCERS>0
